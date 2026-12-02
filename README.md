@@ -4,6 +4,8 @@ Site com as aulas, as atividades e os laboratórios interativos de Cálculo Num�
 
 **Abrir:** https://joseluizdev123.github.io/calculo-numerico-site/
 
+**Vídeo de apresentação (2 min, narrado por mim):** [assistir](https://joseluizdev123.github.io/calculo-numerico-site/video/apresentacao-do-site.mp4) · [arquivo no repositório](video/apresentacao-do-site.mp4)
+
 Desenvolvido por José Luiz de Oliveira Ferreira (RA 176539). Docente: Profa. Dra. Raquel Jahara Lobosco, UNIFESP, São José dos Campos.
 
 - Atividades entregues: [calculo-numerico](https://github.com/joseluizdev123/calculo-numerico)
